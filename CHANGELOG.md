@@ -1,10 +1,12 @@
 # Changelog
 
-## Unreleased
+## 1.0.3 - 2026-12-25
 
 ### Changed
 
 - Upgrade the SDK, the dependencies and the DNA
+- Raise Android Gradle plugin to 9.1.1, Kotlin 2.4.20
+- Describe the Android build versions in the blog
 
 ## 1.0.2 - 2026-11-14
 
@@ -71,7 +73,6 @@
 - Lift the lock file to the newest resolvable versions
 
 - Upgrade the git dependencies to their published versions
-
 
 ## 0.1.6 - 2026-10-24
 
@@ -168,7 +169,6 @@
 - Let the detach of the disposal test fail with a MidiPortGone, which the MIDI host swallows
 
 - Add review fixes of ticket 26
-
 
 ## 0.0.2 - 2026-10-08
 

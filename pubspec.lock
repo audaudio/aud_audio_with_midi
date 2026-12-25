@@ -37,38 +37,38 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      resolved-ref: "4e2eea061cf4a201746c0d2d4ceee050b41c57d7"
+      resolved-ref: abfc97d254b866680665095c7ed858d92dcfe139
       tag-pattern: "{{version}}"
       url: "git@github.com:audaudio/aud_audio.git"
     source: git
-    version: "1.0.0"
+    version: "1.0.1"
   aud_audio_core:
     dependency: "direct main"
     description:
       path: "."
-      resolved-ref: "13762d74b72a963b6686234e9f3e27cc831c439c"
+      resolved-ref: "8e53220c5f68e2e5d5b016da0f5e8c2ba51dddb9"
       tag-pattern: "{{version}}"
       url: "git@github.com:audaudio/aud_audio_core.git"
     source: git
-    version: "1.0.0"
+    version: "1.0.1"
   aud_audio_graph:
     dependency: "direct main"
     description:
       path: "."
-      resolved-ref: "436c4582f06dea6fe7abb666da9b23c6edd2acb9"
+      resolved-ref: "31c06b56a7baa73ff8553020d047ad7203a5467f"
       tag-pattern: "{{version}}"
       url: "git@github.com:audaudio/aud_audio_graph.git"
     source: git
-    version: "1.0.0"
+    version: "1.0.1"
   aud_audio_io:
     dependency: transitive
     description:
       path: "."
-      resolved-ref: "06c3f5fdb497029fbbfc5fcf8e60f50267d27c38"
+      resolved-ref: bc1c7751e26d168a1fb54986536d03f64adb643c
       tag-pattern: "{{version}}"
       url: "git@github.com:audaudio/aud_audio_io.git"
     source: git
-    version: "1.0.0"
+    version: "1.0.1"
   aud_audio_web:
     dependency: transitive
     description:
@@ -82,27 +82,27 @@ packages:
     dependency: transitive
     description:
       path: "."
-      resolved-ref: "921207a7932ecd30ae2b8c5f2d1c5a81ec595d11"
+      resolved-ref: e781733cb4997976de02cd58cb52448fef96dada
       tag-pattern: "{{version}}"
       url: "git@github.com:audaudio/aud_dsp_sampler.git"
     source: git
-    version: "1.0.0"
+    version: "1.0.1"
   aud_midi:
     dependency: "direct main"
     description:
       name: aud_midi
-      sha256: "3481e1a6ace5e32b0bffef4d2196135aaf72d060e73c4d52af706bba6386d769"
+      sha256: eb3903883cf4b05fd9f5064159faaac25b2b39749bd2388eec0683d00f67b5f0
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.0"
+    version: "1.0.1"
   aud_midi_android:
     dependency: transitive
     description:
       name: aud_midi_android
-      sha256: "8a6cf40fc7b713ac9b5721facfe5c4f1569649eb5cc5cc319c1a77d8199d6f1c"
+      sha256: "32dd101b7693e3f217221a7e9fb89a6e8ef61e81050cd1f712748732f5ad83b1"
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.0"
+    version: "1.0.1"
   aud_midi_apple:
     dependency: transitive
     description:
